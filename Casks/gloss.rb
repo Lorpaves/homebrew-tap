@@ -1,6 +1,6 @@
 cask "gloss" do
-  version "1.0.2"
-  sha256 "bc64ae798a65694986b4466d7ef0bab29907b7f555f18d6fbee3f06a5627bc3e"
+  version "1.0.3"
+  sha256 "2a684f80c25d65cf2cfc18f55f1c8f6fbb650234a76f5384bd8a043f0ef4ca94"
 
   url "https://github.com/lorpaves/gloss/releases/download/v#{version}/Gloss-#{version}.dmg"
   name "Gloss"
