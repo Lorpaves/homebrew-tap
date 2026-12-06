@@ -1,6 +1,6 @@
 cask "xoc" do
-  version "0.2.1"
-  sha256 "de6da2e9216bfef1558d16e8aa7b7f8bd13b4754a5cbb36ad452b838e50d2fc5"
+  version "0.2.2"
+  sha256 "56788a141055b922d3a8bb8c1e2bf8f437d94f695aad96a1404a928db29d509b"
 
   url "https://github.com/lorpaves/xoc/releases/download/v#{version}/Xoc-#{version}.dmg"
   name "Xoc"
