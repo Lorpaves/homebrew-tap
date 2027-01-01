@@ -6,6 +6,8 @@ Formulae and casks for my apps.
 
 [Mori](https://github.com/Lorpaves/mori) is a Rust terminal coding agent based on [Dario Code](https://github.com/dario-codes/dario). This formula builds from source and installs `mori` without replacing `claude`.
 
+If Homebrew requires tap trust, review [Formula/mori.rb](Formula/mori.rb) and run `brew trust --formula lorpaves/tap/mori` first. You don't need to trust the entire tap.
+
 ```bash
 brew install lorpaves/tap/mori
 mori --version
