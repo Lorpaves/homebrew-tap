@@ -1,32 +1,32 @@
 class Mori < Formula
   desc "Terminal coding agent with isolated profiles and multiple model providers"
   homepage "https://github.com/Lorpaves/mori"
-  version "2.1.346+mori.4"
+  version "2.1.346+mori.5"
   license "MIT"
 
   on_macos do
     depends_on macos: :ventura
 
     on_arm do
-      url "https://github.com/Lorpaves/mori/releases/download/v2.1.346%2Bmori.4/mori-darwin-arm64", using: :nounzip
-      sha256 "cb2368beb92847a508f9518ade2909222bb83d65582b34f84abb1ec435a0db7c"
+      url "https://github.com/Lorpaves/mori/releases/download/v2.1.346%2Bmori.5/mori-darwin-arm64", using: :nounzip
+      sha256 "fa6f236960279406d6e10c393c8d7ceaa0c822d9a0de79e568217eb1e9bb344d"
     end
 
     on_intel do
-      url "https://github.com/Lorpaves/mori/releases/download/v2.1.346%2Bmori.4/mori-darwin-x64", using: :nounzip
-      sha256 "c10311131ed9dbc84076e9cb321ebac5f44681727c94e87a793e277e5d1f57db"
+      url "https://github.com/Lorpaves/mori/releases/download/v2.1.346%2Bmori.5/mori-darwin-x64", using: :nounzip
+      sha256 "c40d3cea67e04c2021878152a9ae706af0ebb04e17dfb02871b1e3b9488dde56"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Lorpaves/mori/releases/download/v2.1.346%2Bmori.4/mori-linux-arm64", using: :nounzip
-      sha256 "0ec6ac5c051b53045f1e86afeba07e9dc0a18adad82739e57ea60d65e0452f6f"
+      url "https://github.com/Lorpaves/mori/releases/download/v2.1.346%2Bmori.5/mori-linux-arm64", using: :nounzip
+      sha256 "97cca511173fdf1975a2ab5f40f1159b6d2f883dfb7e66bc3c39281a20ecccfb"
     end
 
     on_intel do
-      url "https://github.com/Lorpaves/mori/releases/download/v2.1.346%2Bmori.4/mori-linux-x64", using: :nounzip
-      sha256 "bd7d68422f15c49fb80cbfd56c14ab011c34b1f3f0944a31916f4c4a6cdd1728"
+      url "https://github.com/Lorpaves/mori/releases/download/v2.1.346%2Bmori.5/mori-linux-x64", using: :nounzip
+      sha256 "e1c11bf8946bcbfd10246d5954537331d359d7af70d19b57fb56673bec5bf453"
     end
   end
 
