@@ -1,10 +1,10 @@
 class Mori < Formula
   desc "Terminal coding agent with isolated profiles and multiple model providers"
   homepage "https://github.com/Lorpaves/mori"
-  version "2.1.346+mori.8"
+  version "2.1.346+mori.9"
   license "MIT"
-  url "https://github.com/Lorpaves/mori/releases/download/v2.1.346%2Bmori.8/mori-darwin-arm64", using: :nounzip
-  sha256 "c64668353f76210cf576ad460c538178cd4e4f6e715308e3a7347012dd490ec0"
+  url "https://github.com/Lorpaves/mori/releases/download/v2.1.346%2Bmori.9/mori-darwin-arm64", using: :nounzip
+  sha256 "e5cd3820f6e2c5a947a5cc30c45dd48cadefac1c64f2bdec759d53cd1de95b6b"
 
   depends_on arch: :arm64
   depends_on macos: :ventura
